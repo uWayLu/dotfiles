@@ -9,7 +9,7 @@ hl.bind(mainMod .. " + F2", hl.dsp.exec_cmd("brave"), { description = "Brave Bro
 hl.bind(mainMod .. " + SHIFT + F2", hl.dsp.exec_cmd("brave --user-data-dir=" .. os.getenv("HOME") .. "/.config/BraveSoftware/Brave-Browser/proxy-profile --proxy-server=socks://localhost:9090"), { description = "Brave Proxy 9090 | 啟動 Brave (Proxy 9090)" })
 hl.bind(mainMod .. " + SHIFT + F3", hl.dsp.exec_cmd("brave --user-data-dir=" .. os.getenv("HOME") .. "/.config/BraveSoftware/Brave-Browser/proxy-profile-k232 --proxy-server=socks://localhost:29090"), { description = "Brave Proxy K232 | 啟動 Brave (Proxy K232)" })
 hl.bind(mainMod .. " + F3", hl.dsp.exec_cmd("dolphin"), { description = "File Manager | 啟動 Dolphin 檔案管理員" })
-hl.bind(mainMod .. " + F4", hl.dsp.exec_cmd(terminal .. " ranger"), { description = "Terminal Ranger | 啟動 Ranger 終端檔案管理" })
+hl.bind(mainMod .. " + F4", hl.dsp.exec_cmd(terminal .. " yazi"), { description = "Terminal Yazi | 啟動 Yazi 終端檔案管理" })
 hl.bind(mainMod .. " + F5", hl.dsp.exec_cmd("logseq"), { description = "Logseq Notes | 啟動 Logseq 知識庫" })
 
 -- Screen Snap

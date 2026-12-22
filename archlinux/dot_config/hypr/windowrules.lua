@@ -699,3 +699,14 @@ hl.window_rule({
     float = true,
 })
 
+--# Terminal File Chooser (xdg-desktop-portal-termfilechooser + yazi)
+hl.window_rule({
+    name = "termfilechooser",
+    match = {
+        class = "^(termfilechooser)$",
+    },
+    float = true,
+    center = true,
+    size = "(monitor_w*0.65) (monitor_h*0.70)",
+})
+

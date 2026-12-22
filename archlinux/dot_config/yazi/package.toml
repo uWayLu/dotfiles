@@ -1,0 +1,7 @@
+[[plugin.deps]]
+use = "WhoSowSee/whoosh"
+rev = "149252c"
+hash = "f6c11dc58d674764a4dd20e644138534"
+
+[flavor]
+deps = []

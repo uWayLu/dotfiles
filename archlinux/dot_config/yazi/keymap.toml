@@ -1,0 +1,51 @@
+#:schema https://yazi-rs.github.io/schemas/keymap.json
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "c" ]
+run  = "cd ~/Media/cdn"
+desc = "Go to ~/Media/cdn"
+
+[[mgr.prepend_keymap]]
+on   = [ "u", "p" ]
+run  = '''shell --block --interactive --cursor=15 "cdn-push posts/ %s; printf '\n按 Enter 返回 Yazi...'; read _"'''
+desc = "CDN Push (posts/)"
+
+[[mgr.prepend_keymap]]
+on   = [ "c", "m" ]
+run  = '''shell '{ first=1; for f in %s; do rel="${f#$HOME/Media/cdn/}"; [ "$first" -eq 1 ] && first=0 || printf "\n"; printf "![](https://cdn.uwaylu.net/%%s)" "$rel"; done; } | wl-copy' '''
+desc = "Copy CDN Markdown link(s)"
+
+[[mgr.prepend_keymap]]
+on   = "'"
+run  = "plugin whoosh jump_by_key"
+desc = "Open whoosh bookmark menu"
+
+[[mgr.prepend_keymap]]
+on   = '"'
+run  = "plugin whoosh jump_by_fzf"
+desc = "Fuzzy search whoosh bookmarks"
+
+[[mgr.prepend_keymap]]
+on   = [ "b", "a" ]
+run  = "plugin whoosh save_cwd"
+desc = "Add bookmark (current directory)"
+
+[[mgr.prepend_keymap]]
+on   = [ "b", "A" ]
+run  = "plugin whoosh save"
+desc = "Add bookmark (hovered item)"
+
+[[mgr.prepend_keymap]]
+on   = [ "b", "d" ]
+run  = "plugin whoosh delete_by_key"
+desc = "Delete bookmark by key"
+
+[[mgr.prepend_keymap]]
+on   = [ "b", "D" ]
+run  = "plugin whoosh delete_by_fzf"
+desc = "Delete bookmarks by fzf"
+
+[[mgr.prepend_keymap]]
+on   = [ "b", "r" ]
+run  = "plugin whoosh rename_by_key"
+desc = "Rename bookmark by key"

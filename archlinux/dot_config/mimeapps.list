@@ -1,6 +1,9 @@
 [Added Associations]
 video/x-matroska=mpv.desktop;org.avidemux.Avidemux.desktop;vlc.desktop;
 x-scheme-handler/tonsite=org.telegram.desktop.desktop;
+x-scheme-handler/grokbot=grok-bot.desktop;
+x-scheme-handler/sand=grok-bot.desktop;
+x-scheme-handler/web+msteams=teams-for-linux.desktop;
 
 [Default Applications]
 application/msword=onlyoffice.desktop
@@ -17,3 +20,6 @@ x-scheme-handler/msteams=teams-for-linux.desktop
 x-scheme-handler/tonsite=org.telegram.desktop.desktop
 x-scheme-handler/webcal=brave-browser.desktop
 x-scheme-handler/antigravity=antigravity.desktop
+x-scheme-handler/grokbot=grok-bot.desktop
+x-scheme-handler/sand=grok-bot.desktop
+x-scheme-handler/web+msteams=teams-for-linux.desktop

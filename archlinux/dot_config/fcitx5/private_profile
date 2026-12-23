@@ -18,7 +18,7 @@ Name=Default
 # Layout
 Default Layout=us
 # Default Input Method
-DefaultIM=chewing
+DefaultIM=zuin
 
 [Groups/1/Items/0]
 # Name
@@ -28,7 +28,7 @@ Name=keyboard-us
 
 [Groups/1/Items/1]
 # Name
-Name=chewing
+Name=zuin
 # Layout
 # Layout=
 

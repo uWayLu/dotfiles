@@ -1575,3 +1575,9 @@ git push -u origin archive/logseq
 : 1792142394:0;svn st
 : 1792402855:0;cat config/version.php
 : 1792402860:0;svn st
+: 1796799584:0;svn up
+: 1796799588:0;svn log | less
+: 1796802486:0;npm run dev
+: 1796802493:0;npm run webb
+: 1796804660:0;svn st
+: 1796870730:0;svn up

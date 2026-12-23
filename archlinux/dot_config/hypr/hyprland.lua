@@ -17,6 +17,8 @@ hl.env("QT_AUTO_SCREEN_SCALE_FACTOR", "1")
 hl.env("MOZ_ENABLE_WAYLAND", "1")
 hl.env("GDK_SCALE", "1")
 hl.env("GTK_USE_PORTAL", "1")
+hl.env("LANG", "zh_TW.UTF-8")
+hl.env("LANGUAGE", "zh_TW:en_US:en")
 hl.env("LC_CTYPE", "zh_TW.UTF-8")
 
 -- Input method (fcitx5)

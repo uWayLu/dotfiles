@@ -1,12 +1,22 @@
 [Hotkey]
-# Enumerate when press trigger key repeatedly
-EnumerateWithTriggerKeys=True
+# Enumerate when holding modifier of Toggle key
+# EnumerateWithTriggerKeys=True
+# Consume redundant Activate/Deactivate key
+# ConsumeRedundantActivateKeys=False
 # Skip first input method while enumerating
-EnumerateSkipFirst=False
+# EnumerateSkipFirst=False
+# Time limit in milliseconds for triggering modifier key shortcuts
+# ModifierOnlyKeyTimeout=250
 
 [Hotkey/TriggerKeys]
 0=Zenkaku_Hankaku
 1=Hangul
+
+# [Hotkey/ActivateKeys]
+# 0=Hangul_Hanja
+
+# [Hotkey/DeactivateKeys]
+# 0=Hangul_Romaja
 
 [Hotkey/AltTriggerKeys]
 0=Shift+Shift_R
@@ -18,66 +28,60 @@ EnumerateSkipFirst=False
 [Hotkey/EnumerateBackwardKeys]
 0=Control+Shift_R
 
-[Hotkey/EnumerateGroupForwardKeys]
-0=Super+space
+# [Hotkey/EnumerateGroupForwardKeys]
+# 0=Super+space
 
-[Hotkey/EnumerateGroupBackwardKeys]
-0=Shift+Super+space
+# [Hotkey/EnumerateGroupBackwardKeys]
+# 0=Shift+Super+space
 
-[Hotkey/ActivateKeys]
-0=Hangul_Hanja
+# [Hotkey/PrevPage]
+# 0=Up
 
-[Hotkey/DeactivateKeys]
-0=Hangul_Romaja
+# [Hotkey/NextPage]
+# 0=Down
 
-[Hotkey/PrevPage]
-0=Up
+# [Hotkey/PrevCandidate]
+# 0=Shift+Tab
 
-[Hotkey/NextPage]
-0=Down
+# [Hotkey/NextCandidate]
+# 0=Tab
 
-[Hotkey/PrevCandidate]
-0=Shift+Tab
-
-[Hotkey/NextCandidate]
-0=Tab
-
-[Hotkey/TogglePreedit]
-0=Control+Alt+P
+# [Hotkey/TogglePreedit]
+# 0=Control+Alt+P
 
 [Behavior]
-# Active By Default
-ActiveByDefault=False
+# Activate input method by default
+# ActiveByDefault=False
 # Reset state on Focus In
-resetStateWhenFocusIn=No
+# resetStateWhenFocusIn=No
 # Share Input State
 ShareInputState=All
 # Show preedit in application
-PreeditEnabledByDefault=True
+# PreeditEnabledByDefault=True
 # Show Input Method Information when switch input method
-ShowInputMethodInformation=True
+# ShowInputMethodInformation=True
 # Show Input Method Information when changing focus
 showInputMethodInformationWhenFocusIn=True
 # Show compact input method information
-CompactInputMethodInformation=True
+# CompactInputMethodInformation=True
 # Show first input method information
-ShowFirstInputMethodInformation=True
-# Default page size
+# ShowFirstInputMethodInformation=True
+# Default Candidates per page
 DefaultPageSize=7
-# Override Xkb Option
-OverrideXkbOption=False
-# Custom Xkb Option
-CustomXkbOption=
+# Override XKB Option
+# OverrideXkbOption=False
+# Custom XKB Option
+# CustomXkbOption=
 # Force Enabled Addons
-EnabledAddons=
+# EnabledAddons=
 # Force Disabled Addons
-DisabledAddons=
+# DisabledAddons=
 # Preload input method to be used by default
-PreloadInputMethod=True
+# PreloadInputMethod=True
 # Allow input method in the password field
-AllowInputMethodForPassword=False
+# AllowInputMethodForPassword=False
 # Show preedit text when typing password
-ShowPreeditForPassword=False
+# ShowPreeditForPassword=False
 # Interval of saving user data in minutes
-AutoSavePeriod=30
+# AutoSavePeriod=30
 
